@@ -1,0 +1,3 @@
+# Welcome to the docker-flatcam wiki!
+
+After spending a day getting flatcam "dockerized" and seeming to work, it didn't display the Gerber files when I loaded them in.  I did see some white areas but no traces, holes, vias, etc.  I suspect the plotin color is "white" perhaps, but I haven't looked into it further (yet).  Flatcam looks like it could be very nice, but it doesn't seem to have much development support at the moment.  
